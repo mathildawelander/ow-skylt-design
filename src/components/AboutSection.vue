@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="om-mig" class="about">
     <div class="about-image">
       <img src="/ove.jpg" alt="Porträtt av Ove" loading="lazy" />

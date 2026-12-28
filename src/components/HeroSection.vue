@@ -1,5 +1,5 @@
-<template>
-  <section id="hem" class="hero">
+﻿<template>
+  <section class="hero">
     <div class="hero-copy">
       <h1>Från din idé till något unikt.</h1>
       <p class="hero-intro">Personlig design och hantverk.</p>

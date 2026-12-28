@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <section id="kontakt" class="contact-band">
     <h2>Har du en idé? Vi skapar något tillsammans.</h2>
     <p class="contact-steps">Din idé / Vi formar lösningen / Jag skapar produkten</p>

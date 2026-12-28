@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const products = [
   { title: 'Personliga skyltar', image: '/skylt.jpg', alt: 'Rund träskylt med bi och texten Honung' },
   { title: 'Tavlor', image: '/tavla.jpg', alt: 'Trätavla med ett landskap i olika träslag' },
@@ -9,7 +9,7 @@ const products = [
 
 <template>
   <section id="projekt" class="products">
-    <h2>Inspiration & produkter</h2>
+    <h2>Inspiration &amp; produkter</h2>
     <div class="product-grid">
       <article v-for="product in products" :key="product.title" class="product-card">
         <img :src="product.image" :alt="product.alt" loading="lazy" />
